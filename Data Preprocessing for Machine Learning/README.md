@@ -1,5 +1,5 @@
 > [!NOTE]
-> ## 🧹 03. Data Preprocessing for Machine Learning
+> ## 🧹 Data Preprocessing for Machine Learning
 
 > A practical, step-by-step guide to preparing raw datasets for machine learning—covering data loading, cleaning, transformation, dataset splitting, exploratory analysis, and visualization.
 
