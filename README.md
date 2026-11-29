@@ -26,13 +26,13 @@ Whether you are learning Machine Learning from scratch or revising key concepts,
 | :--- | :--- | :--- |
 | **1. Foundations** | `01` – `04` | Getting Started, ML Introduction, Data Preprocessing, ML Paradigms (Supervised, Unsupervised, Semi-Supervised, RL) |
 | **2. Core Algorithms** | `05` – `09` | Supervised Learning, Regression, Unsupervised Learning, Association Rule Mining, Reinforcement Learning |
-| **3. Optimization & Deep Learning** | `10` – `13` | Dimensionality Reduction, Regularization & Optimization, Advanced ML Trends, Introduction to Keras |
+| **3. Optimization & Deep Learning** | `10` – `12` | Dimensionality Reduction, Regularization & Optimization, Advanced ML Trends, Introduction to Keras |
 
 ---
 
 ## 🚀 How to Use This Repository
 
-1. **Follow the Sequence (`01` → `13`):** Work through the modules step by step to build intuition from data cleaning to model optimization and neural networks.
+1. **Follow the Sequence (`01` → `12`):** Work through the modules step by step to build intuition from data cleaning to model optimization and neural networks.
 2. **Review Notes & Code:** Navigate through the individual topic folders to review code snippets, mathematical foundations, and model architectures.
 
 ---
